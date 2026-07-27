@@ -5,6 +5,8 @@ let f=document.querySelector(".fp");
 let h=document.querySelector(".hero3h");
 let price=document.querySelector(".pri");
 let cross=document.querySelector(".cross");
+let icon=document.querySelector(".menu");
+const nav = document.querySelector(".navpart2");
 const images=[
     "dramatic-keyboard-shadows-stockcake.jpg",
     "g230-virtual-71-surround-sound-gaming-headset-8442768.webp",
@@ -76,3 +78,8 @@ pre.addEventListener("click", () => {
       price.innerText=prices[i]
      cross.innerText=crosses[i]
 });
+icon.addEventListener("click",(i)=>{
+     console.log(nav.className);
+    nav.classList.toggle("show");
+     console.log(nav.className);
+})
