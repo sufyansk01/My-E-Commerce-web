@@ -2,6 +2,7 @@
     margin: 0%;
     padding: 0%;
     color: white;
+    box-sizing: border-box;
 }
 html{
     scroll-behavior: smooth;
@@ -177,9 +178,8 @@ gap: 40px;
     font-weight: 100;
 }
 .tag{
-   width:100%;
-   overflow: hidden;
-   margin: 10px;
+ width: calc(100% - 20px);
+    margin: 10px;
 }
 button{
     width: 90%;
@@ -217,6 +217,7 @@ border: 1px solid gray;
 @media (max-width:810px){
 .png{
     width: 100%;
+    display: none;
 }
 .p1{
     width: 12vw;
@@ -425,6 +426,11 @@ border: 1px solid gray;
     margin-top: 1rem;
 }
 @media (max-width:810px){
+    .tag2,.tag3{
+        width: 100%;
+        margin: 0;
+
+    }
 .boxes{
     display: flex;
     flex-direction: column;
@@ -674,4 +680,9 @@ border: 1px solid gray;
 .cr{
     text-align: center;
     padding: 40px;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
